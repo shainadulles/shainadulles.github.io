@@ -1,0 +1,21 @@
+---
+title: "projects"
+format: html
+---
+
+---
+title: "Projects"
+---
+
+## Justice-Focused Trends in NIH-Funded Research
+How has the language of biomedical research changed over a decade? We built an NLP pipeline in Python (TF-IDF, NMF topic modeling and regex classification) on 73,702 PubMed abstracts from 2015 to 2025, and used two-proportion z-tests to find which topics significantly grew or shrank.
+
+## Does Heavy Metal Change Your Brain Chemistry?
+We designed a randomized block experiment (n = 100, blocked by sex) testing how music genre affects serotonin and cortisol. Result: heavy metal listeners had significantly higher serotonin than classical listeners (+4.03 ng/mL, p < 0.001). Analyzed with two-way ANOVA and Tukey HSD in R.
+
+## Skin Cancer Classification
+Ridge logistic regression and LDA on a 50,000-row mixed-type dataset, with a lot of missing-data wrangling and predictor selection using statistical tests and decision trees.
+
+## Commercial Real Estate Strategy for Savills
+*UCLA DataFest 2025*
+We analyzed leasing, rent and occupancy trends across major U.S. markets in R to find where Savills should expand, and presented the findings at DataFest.

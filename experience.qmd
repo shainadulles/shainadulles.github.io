@@ -1,0 +1,34 @@
+---
+title: "Experience"
+format: html
+---
+
+## Corebridge Financial
+*Formerly AIG Life & Retirement · June 2025 – August 2026*
+
+For two years I worked on the Individual Retirement team, and it was a great place to learn by doing!
+
+**Summer 2026: Strategy & Business Analytics Intern**
+My main project was a model that forecasts how each retirement product's sales would hold up under economic stress scenarios, with one regression model per product. I also helped build a rate elasticity model on how sales respond to rate changes, and a Copilot chatbot that reviews SQL code against the team's style rules.
+
+**2025–26: Strategy & Business Analyst (part-time)**
+I tracked down a data-loss bug in a production SQL pipeline and redesigned the load logic so history stopped disappearing. I also helped validate data flowing into Snowflake through a GitHub-based ETL pipeline, and helped create a SharePoint resource center that put all of our team's scattered resources in one place.
+
+**Summer 2025: Product Management Intern**
+My first corporate job! I built Python simulations to fill in missing AUM values for about 2,000 advisors, used regression and K-Means clustering to benchmark sales productivity against peers, and analyzed 20+ competitors in the annuity market.
+
+## Women Founders Network
+*Due Diligence Analyst · June – October 2025*
+
+I evaluated women-led startups on their market, financials and leadership, and presented findings to help judges make investment decisions.
+
+## Around campus
+
+- **Co-Chair, Undergraduate Math Council** (2024 – present): organizing events that get math students and professors in the same room (with snacks)
+- **Learning Assistant, Math 31AL** (Fall 2025): helped 60+ students through introductory calculus using worksheets and active learning techniques
+- **DataFest Organizing Committee, Finance & Sponsorships** (2024–25): worked with sponsors and donors to fund UCLA's biggest data hackathon
+- **Co-host of *Tadka* on UCLA Radio:** a show about Indian identity, the diaspora, and Bollywood
+
+## When I'm not working
+
+You can probably find me baking something, trying a new restaurant for the food Instagram I run with my best friend, or doing the NYT games / Krillion / LinkedIn Queens!

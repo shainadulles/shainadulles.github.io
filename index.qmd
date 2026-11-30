@@ -1,0 +1,44 @@
+---
+title: "Shaina Dulles"
+subtitle: "Statistics & Data Science @ UCLA"
+image: images/profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:shainadulles@ucla.edu
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/shainadulles
+    - icon: file-earmark-pdf
+      text: Resume
+      href: files/resume.pdf
+---
+
+Hi, I'm Shaina! I'm a senior at UCLA studying **Statistics and Data Science** with a minor in **Public Affairs**. I am interested in the intersection of business and data, especially when it involves answering a question regarding finance, investments or product strategy.
+
+## Education
+
+**University of California, Los Angeles**\
+B.S. Statistics and Data Science, Minor in Public Affairs · Expected 2027 · GPA 3.75
+
+## What I've been up to
+
+For the past two years I've been at **Corebridge Financial** on the Individual Retirement team. I've built sales forecasting models, fixed production SQL pipelines, and run simulations on advisor data. I also worked as a due diligence analyst for the **Women Founders Network**.
+
+[See my full experience →](experience.qmd)
+
+## Projects
+
+- **NLP analysis** of 73,000+ NIH-funded research abstracts
+- **Does heavy metal change your brain chemistry?** A randomized block experiment
+- **Skin cancer classification** with ridge logistic regression and LDA
+- **Commercial real estate strategy** for Savills at UCLA DataFest 2025
+
+[See project details →](projects.qmd)
+
+## Let's talk!
+
+I'm always happy to chat about data, finance, or good food in LA. Reach me by [email](mailto:shainadulles@ucla.edu) or on [LinkedIn](https://www.linkedin.com/in/shainadulles), or [grab my resume](files/resume.pdf).
