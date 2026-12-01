@@ -26,7 +26,7 @@ B.S. Statistics and Data Science, Minor in Public Affairs · Expected 2027 · GP
 
 ## What I've been up to
 
-For the past two years I've been at **Corebridge Financial** on the Individual Retirement team. I've built sales forecasting models, fixed production SQL pipelines, and run simulations on advisor data. I also worked as a due diligence analyst for the **Women Founders Network**.
+For the past two years I've been at **Corebridge Financial** on the Individual Retirement team. I've built sales forecasting models, fixed production SQL pipelines, and run simulations on advisor data. 
 
 [See my full experience →](experience.qmd)
 

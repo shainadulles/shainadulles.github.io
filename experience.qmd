@@ -17,11 +17,6 @@ I tracked down a data-loss bug in a production SQL pipeline and redesigned the l
 **Summer 2025: Product Management Intern**
 My first corporate job! I built Python simulations to fill in missing AUM values for about 2,000 advisors, used regression and K-Means clustering to benchmark sales productivity against peers, and analyzed 20+ competitors in the annuity market.
 
-## Women Founders Network
-*Due Diligence Analyst · June – October 2025*
-
-I evaluated women-led startups on their market, financials and leadership, and presented findings to help judges make investment decisions.
-
 ## Around campus
 
 - **Co-Chair, Undergraduate Math Council** (2024 – present): organizing events that get math students and professors in the same room (with snacks)
